@@ -5,15 +5,6 @@ I build modern web applications with TypeScript, create engaging user experience
 
 ---
 
-## 🚀 About Me
-
-- 💻  JavaScript/TypeScript Developer
-- 🎨 Passionate about UI/UX and smooth animations
-- 🌱 Constantly learning and experimenting with new technologies
-
-
----
-
 ## Tech Stack
 
 ### Frontend
@@ -40,46 +31,10 @@ I build modern web applications with TypeScript, create engaging user experience
 
 ---
 
-## What I Build
-
-✨ Responsive Websites
-
-⚡ Full-Stack Applications
-
-🎭 Interactive Animations
-
-🔗 REST APIs
-
-📱 Modern User Interfaces
-
-🌐 Portfolio & Business Websites
 
 ---
 
-## Current Focus
 
-```ts
-const currentlyWorkingOn = {
-  frontend: ["TypeScript", "React", "Next.js"],
-  backend: ["Node.js", "Express"],
-  styling: ["Tailwind CSS", "Advanced Animations"],
-  goal: "Building high-quality products and improving system design skills"
-};
-```
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bistpramod&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bistpramod&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ## Connect
 
