@@ -1,6 +1,5 @@
-# Hey, I'm Pra 👋
+# Hey, I'm Pramod 👋
 
-Full-Stack Developer from Nepal 🇳🇵
 
 I build modern web applications with TypeScript, create engaging user experiences with animations, and develop scalable backend systems.
 
@@ -8,11 +7,10 @@ I build modern web applications with TypeScript, create engaging user experience
 
 ## 🚀 About Me
 
-- 💻 Full-Stack JavaScript/TypeScript Developer
+- 💻  JavaScript/TypeScript Developer
 - 🎨 Passionate about UI/UX and smooth animations
-- ⚡ Building modern web applications and APIs
 - 🌱 Constantly learning and experimenting with new technologies
-- 🛠 Love turning ideas into real products
+
 
 ---
 
@@ -38,7 +36,6 @@ I build modern web applications with TypeScript, create engaging user experience
 
 ![Git](https://skillicons.dev/icons?i=git)
 ![GitHub](https://skillicons.dev/icons?i=github)
-![Vercel](https://skillicons.dev/icons?i=vercel)
 ![VSCode](https://skillicons.dev/icons?i=vscode)
 
 ---
