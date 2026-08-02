@@ -46,4 +46,4 @@ I build modern web applications with TypeScript, create engaging user experience
 
 ---
 
-> Building things, learning every day, and enjoying the process.
+// > Building things, learning every day, and enjoying the process.
