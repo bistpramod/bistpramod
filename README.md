@@ -38,7 +38,7 @@ I build modern web applications with TypeScript, create engaging user experience
 
 ## Connect
 
-🌍 Website: bistpramod.com.np // currently down
+🌍 Website: www.bistpramod.com.np 
 
 🐦 X: @bistpramod113
 
